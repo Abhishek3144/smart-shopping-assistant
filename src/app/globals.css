@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --color-paper: #f1f4ec;
+  --color-card: #ffffff;
+  --color-ink: #1b2b22;
+  --color-ink-soft: #55665a;
+  --color-line: #dce3d2;
+  --color-accent: #c1452d;
+  --color-accent-soft: #f6ded8;
+  --color-citrus: #b3791f;
+  --color-citrus-soft: #f5e6c8;
+}
+
+@theme inline {
+  --color-paper: var(--color-paper);
+  --color-card: var(--color-card);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-line: var(--color-line);
+  --color-accent: var(--color-accent);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-citrus: var(--color-citrus);
+  --color-citrus-soft: var(--color-citrus-soft);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@keyframes sonar-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}
+
+.animate-sonar {
+  animation: sonar-ring 1.8s cubic-bezier(0.2, 0.6, 0.4, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sonar {
+    animation: none;
+    opacity: 0;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* Mobile-first interaction polish */
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+button,
+select {
+  touch-action: manipulation;
+}
+
+@media (max-width: 639px) {
+  main {
+    min-height: calc(100dvh - 65px);
+  }
+}
+
+@media (min-width: 1024px) {
+  main {
+    min-height: calc(100dvh - 72px);
+  }
+}

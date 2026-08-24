@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/store/*": ["./store/*"],
+      "@/hooks/*": ["./hooks/*"],
+      "@/data/*": ["./data/*"],
+      "@/lib/*": ["./lib/*"]
+    }
+  }
+}

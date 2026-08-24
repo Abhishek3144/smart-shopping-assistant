@@ -1,0 +1,410 @@
+[
+  {
+    "name": "apples",
+    "category": "Produce",
+    "price": 2.99,
+    "substitutes": ["pears"],
+    "pairsWith": ["peanut butter", "cinnamon"]
+  },
+  {
+    "name": "bananas",
+    "category": "Produce",
+    "price": 1.49,
+    "substitutes": ["apples"],
+    "pairsWith": ["cereal", "peanut butter"]
+  },
+  {
+    "name": "oranges",
+    "category": "Produce",
+    "price": 3.49,
+    "substitutes": ["grapefruits"],
+    "pairsWith": ["orange juice", "yogurt"]
+  },
+  {
+    "name": "mangoes",
+    "category": "Produce",
+    "price": 4.99,
+    "substitutes": ["peaches"],
+    "pairsWith": ["yogurt", "ice cream"]
+  },
+  {
+    "name": "strawberries",
+    "category": "Produce",
+    "price": 3.99,
+    "substitutes": ["blueberries"],
+    "pairsWith": ["yogurt", "cream"]
+  },
+  {
+    "name": "grapes",
+    "category": "Produce",
+    "price": 3.49,
+    "substitutes": ["berries"],
+    "pairsWith": ["cheese", "yogurt"]
+  },
+  {
+    "name": "tomatoes",
+    "category": "Produce",
+    "price": 2.49,
+    "substitutes": ["bell peppers"],
+    "pairsWith": ["onions", "bread"]
+  },
+  {
+    "name": "potatoes",
+    "category": "Produce",
+    "price": 2.99,
+    "substitutes": ["sweet potatoes"],
+    "pairsWith": ["onions", "butter"]
+  },
+  {
+    "name": "onions",
+    "category": "Produce",
+    "price": 1.99,
+    "substitutes": ["shallots"],
+    "pairsWith": ["potatoes", "tomatoes"]
+  },
+  {
+    "name": "carrots",
+    "category": "Produce",
+    "price": 1.79,
+    "substitutes": ["sweet potatoes"],
+    "pairsWith": ["peas", "chicken breast"]
+  },
+
+  {
+    "name": "milk",
+    "category": "Dairy",
+    "price": 3.49,
+    "substitutes": ["almond milk", "oat milk"],
+    "pairsWith": ["cereal", "cookies"]
+  },
+  {
+    "name": "almond milk",
+    "category": "Dairy",
+    "price": 4.49,
+    "substitutes": ["oat milk", "milk"],
+    "pairsWith": ["cereal", "coffee"]
+  },
+  {
+    "name": "oat milk",
+    "category": "Dairy",
+    "price": 4.29,
+    "substitutes": ["almond milk", "milk"],
+    "pairsWith": ["cereal", "coffee"]
+  },
+  {
+    "name": "eggs",
+    "category": "Dairy",
+    "price": 3.99,
+    "substitutes": [],
+    "pairsWith": ["bread", "butter"]
+  },
+  {
+    "name": "butter",
+    "category": "Dairy",
+    "price": 4.99,
+    "substitutes": ["margarine"],
+    "pairsWith": ["bread", "potatoes"]
+  },
+  {
+    "name": "cheese",
+    "category": "Dairy",
+    "price": 5.49,
+    "substitutes": ["cheddar cheese"],
+    "pairsWith": ["bread", "crackers"]
+  },
+  {
+    "name": "yogurt",
+    "category": "Dairy",
+    "price": 2.99,
+    "substitutes": ["greek yogurt"],
+    "pairsWith": ["strawberries", "granola"]
+  },
+  {
+    "name": "greek yogurt",
+    "category": "Dairy",
+    "price": 4.49,
+    "substitutes": ["yogurt"],
+    "pairsWith": ["berries", "granola"]
+  },
+
+  {
+    "name": "bread",
+    "category": "Bakery",
+    "price": 2.49,
+    "substitutes": ["bagels"],
+    "pairsWith": ["butter", "eggs"]
+  },
+  {
+    "name": "bagels",
+    "category": "Bakery",
+    "price": 3.49,
+    "substitutes": ["bread"],
+    "pairsWith": ["cream cheese", "butter"]
+  },
+  {
+    "name": "croissants",
+    "category": "Bakery",
+    "price": 4.99,
+    "substitutes": ["muffins"],
+    "pairsWith": ["butter", "coffee"]
+  },
+  {
+    "name": "muffins",
+    "category": "Bakery",
+    "price": 3.99,
+    "substitutes": ["croissants"],
+    "pairsWith": ["coffee", "milk"]
+  },
+  {
+    "name": "cookies",
+    "category": "Bakery",
+    "price": 3.49,
+    "substitutes": ["biscuits"],
+    "pairsWith": ["milk", "coffee"]
+  },
+
+  {
+    "name": "chicken breast",
+    "category": "Meat & Seafood",
+    "price": 7.99,
+    "substitutes": ["chicken thighs"],
+    "pairsWith": ["rice", "carrots"]
+  },
+  {
+    "name": "chicken thighs",
+    "category": "Meat & Seafood",
+    "price": 6.99,
+    "substitutes": ["chicken breast"],
+    "pairsWith": ["rice", "potatoes"]
+  },
+  {
+    "name": "ground beef",
+    "category": "Meat & Seafood",
+    "price": 8.99,
+    "substitutes": ["ground turkey"],
+    "pairsWith": ["pasta", "tomatoes"]
+  },
+  {
+    "name": "salmon",
+    "category": "Meat & Seafood",
+    "price": 11.99,
+    "substitutes": ["tuna"],
+    "pairsWith": ["rice", "lemon"]
+  },
+  {
+    "name": "shrimp",
+    "category": "Meat & Seafood",
+    "price": 9.99,
+    "substitutes": ["fish"],
+    "pairsWith": ["rice", "pasta"]
+  },
+
+  {
+    "name": "rice",
+    "category": "Pantry",
+    "price": 4.99,
+    "substitutes": ["quinoa"],
+    "pairsWith": ["chicken breast", "vegetables"]
+  },
+  {
+    "name": "pasta",
+    "category": "Pantry",
+    "price": 2.49,
+    "substitutes": ["noodles"],
+    "pairsWith": ["tomato sauce", "ground beef"]
+  },
+  {
+    "name": "flour",
+    "category": "Pantry",
+    "price": 3.49,
+    "substitutes": ["whole wheat flour"],
+    "pairsWith": ["eggs", "butter"]
+  },
+  {
+    "name": "sugar",
+    "category": "Pantry",
+    "price": 2.99,
+    "substitutes": ["brown sugar"],
+    "pairsWith": ["flour", "coffee"]
+  },
+  {
+    "name": "salt",
+    "category": "Pantry",
+    "price": 1.49,
+    "substitutes": [],
+    "pairsWith": ["rice", "pasta"]
+  },
+  {
+    "name": "cooking oil",
+    "category": "Pantry",
+    "price": 5.99,
+    "substitutes": ["olive oil"],
+    "pairsWith": ["rice", "vegetables"]
+  },
+  {
+    "name": "olive oil",
+    "category": "Pantry",
+    "price": 8.99,
+    "substitutes": ["cooking oil"],
+    "pairsWith": ["pasta", "salad"]
+  },
+  {
+    "name": "tomato sauce",
+    "category": "Pantry",
+    "price": 2.99,
+    "substitutes": ["tomato paste"],
+    "pairsWith": ["pasta", "ground beef"]
+  },
+
+  {
+    "name": "frozen peas",
+    "category": "Frozen",
+    "price": 2.49,
+    "substitutes": ["frozen mixed vegetables"],
+    "pairsWith": ["rice", "chicken breast"]
+  },
+  {
+    "name": "frozen corn",
+    "category": "Frozen",
+    "price": 2.29,
+    "substitutes": ["canned corn"],
+    "pairsWith": ["rice", "chicken breast"]
+  },
+  {
+    "name": "frozen mixed vegetables",
+    "category": "Frozen",
+    "price": 3.49,
+    "substitutes": ["frozen peas"],
+    "pairsWith": ["rice", "chicken breast"]
+  },
+  {
+    "name": "ice cream",
+    "category": "Frozen",
+    "price": 5.99,
+    "substitutes": ["frozen yogurt"],
+    "pairsWith": ["cookies", "strawberries"]
+  },
+
+  {
+    "name": "water",
+    "category": "Beverages",
+    "price": 1.49,
+    "substitutes": [],
+    "pairsWith": []
+  },
+  {
+    "name": "orange juice",
+    "category": "Beverages",
+    "price": 4.49,
+    "substitutes": ["apple juice"],
+    "pairsWith": ["breakfast cereal", "eggs"]
+  },
+  {
+    "name": "apple juice",
+    "category": "Beverages",
+    "price": 3.99,
+    "substitutes": ["orange juice"],
+    "pairsWith": ["breakfast cereal"]
+  },
+  {
+    "name": "coffee",
+    "category": "Beverages",
+    "price": 7.99,
+    "substitutes": ["tea"],
+    "pairsWith": ["milk", "sugar"]
+  },
+  {
+    "name": "tea",
+    "category": "Beverages",
+    "price": 5.49,
+    "substitutes": ["coffee"],
+    "pairsWith": ["sugar", "cookies"]
+  },
+
+  {
+    "name": "potato chips",
+    "category": "Snacks",
+    "price": 3.49,
+    "substitutes": ["tortilla chips"],
+    "pairsWith": ["salsa", "soft drinks"]
+  },
+  {
+    "name": "popcorn",
+    "category": "Snacks",
+    "price": 2.99,
+    "substitutes": ["potato chips"],
+    "pairsWith": ["soft drinks"]
+  },
+  {
+    "name": "granola bars",
+    "category": "Snacks",
+    "price": 4.49,
+    "substitutes": ["protein bars"],
+    "pairsWith": ["yogurt", "milk"]
+  },
+  {
+    "name": "peanuts",
+    "category": "Snacks",
+    "price": 2.99,
+    "substitutes": ["almonds"],
+    "pairsWith": ["bananas", "coffee"]
+  },
+
+  {
+    "name": "dish soap",
+    "category": "Household",
+    "price": 3.99,
+    "substitutes": ["dishwasher detergent"],
+    "pairsWith": []
+  },
+  {
+    "name": "laundry detergent",
+    "category": "Household",
+    "price": 9.99,
+    "substitutes": ["laundry pods"],
+    "pairsWith": []
+  },
+  {
+    "name": "paper towels",
+    "category": "Household",
+    "price": 6.99,
+    "substitutes": ["napkins"],
+    "pairsWith": []
+  },
+  {
+    "name": "trash bags",
+    "category": "Household",
+    "price": 7.49,
+    "substitutes": [],
+    "pairsWith": []
+  },
+
+  {
+    "name": "shampoo",
+    "category": "Personal Care",
+    "price": 6.99,
+    "substitutes": ["conditioner"],
+    "pairsWith": ["conditioner"]
+  },
+  {
+    "name": "soap",
+    "category": "Personal Care",
+    "price": 2.49,
+    "substitutes": ["body wash"],
+    "pairsWith": ["shampoo"]
+  },
+  {
+    "name": "toothpaste",
+    "category": "Personal Care",
+    "price": 4.49,
+    "substitutes": [],
+    "pairsWith": ["toothbrush"]
+  },
+  {
+    "name": "toothbrush",
+    "category": "Personal Care",
+    "price": 3.99,
+    "substitutes": [],
+    "pairsWith": ["toothpaste"]
+  }
+]
